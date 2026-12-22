@@ -18,7 +18,7 @@ Aquí encontrarás todo el código fuente, arquitecturas de datos, *notebooks*, 
 
 > *A medida que se publiquen los vídeos en el canal, cada episodio contará con su propia carpeta numerada y su guía paso a paso.*
 
-* 📁 `00-entorno-base/` — *(Próximamente)* Configuración local Open Source con Docker y Python.
+* 📁[`00-entorno-base/`](./00-entorno-base) — Configuración local Open Source con WSL 2, Docker, Python, DuckDB y Ollama.
 * 📁 `01-primer-proyecto/` — *(Próximamente)* Primer laboratorio práctico del canal.
 
 ---
